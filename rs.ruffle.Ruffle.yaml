@@ -5,10 +5,9 @@ sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
   - org.freedesktop.Sdk.Extension.openjdk25
-  - org.freedesktop.Sdk.Extension.llvm23
 command: ruffle
 build-options:
-  append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/openjdk25/bin:/usr/lib/sdk/llvm23/bin
+  append-path: /usr/lib/sdk/rust-stable/bin:/usr/lib/sdk/openjdk25/bin
 
 finish-args:
   - --socket=wayland
